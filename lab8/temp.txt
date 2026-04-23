@@ -1,0 +1,14 @@
+mkdir myfolder
+cd myfolder
+echo Hello > file1.txt
+echo Backup test > file2.txt
+dir
+
+cd ..
+tar -cvf backup.tar myfolder
+
+del myfolder\file1.txt
+
+tar -xvf backup.tar
+
+dir myfolder
